@@ -7,7 +7,7 @@
 @import '~camunda-bpmn-js/dist/assets/bpmn-font/css/bpmn-embedded.css';
 @import '~camunda-bpmn-js/dist/assets/diagram-js-minimap.css';
 @import '~camunda-bpmn-js/dist/assets/properties-panel.css';
-@import '~camunda-bpmn-js/dist/assets/element-templates.css';
+@import '~bpmn-js-element-templates/dist/assets/element-templates.css';
 @import '~camunda-bpmn-js/dist/assets/element-template-chooser.css';
 @import '~camunda-bpmn-js/dist/assets/color-picker.css';
 @import '~camunda-bpmn-js/dist/assets/popup-menu.css';

@@ -29,7 +29,7 @@ ___Note:__ Yet to be released changes appear here._
 * `DEPS`: update to `@camunda/linting-autofix@0.3.1`
 * `DEPS`: update to `@camunda8/sdk@8.8.23`
 * `DEPS`: update to `bpmn-js@18.33.1`
-* `DEPS`: update to `bpmn-js-element-templates@2.40.3`
+* `DEPS`: update to `bpmn-js-element-templates@2.41.0`
 * `DEPS`: update to `bpmn-js-properties-panel@5.65.4`
 * `DEPS`: update to `camunda-bpmn-js@5.39.0`
 * `DEPS`: update to `camunda-dmn-js@4.1.0`
@@ -38,6 +38,7 @@ ___Note:__ Yet to be released changes appear here._
 
 ### BPMN
 
+* `FEAT`: keep user input when updating or migrating element templates that define `updatePaths` ([bpmn-io/bpmn-js-element-templates#315](https://github.com/bpmn-io/bpmn-js-element-templates/issues/315))
 * `FEAT`: resize FEEL and text popups in Camunda 8 BPMN, remember their size and position across sessions, and save FEEL edits without closing the popup ([#4452](https://github.com/camunda/camunda-modeler/issues/4452), [#6313](https://github.com/camunda/camunda-modeler/pull/6313))
 * `FIX`: correct FEEL popup undo/redo and preserve FEEL mode when applying edits ([#3902](https://github.com/camunda/camunda-modeler/issues/3902), [bpmn-io/properties-panel#571](https://github.com/bpmn-io/properties-panel/pull/571))
 * `FIX`: explain FEEL playground connection issues and offer an action to configure the connection ([#6312](https://github.com/camunda/camunda-modeler/pull/6312))
