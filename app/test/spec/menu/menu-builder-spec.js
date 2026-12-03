@@ -473,6 +473,50 @@ describe('MenuBuilder', function() {
   });
 
 
+  describe('open recent menu', function() {
+
+    function getOpenRecent(closedTabs) {
+      const menuBuilder = new MenuBuilder({ state: { closedTabs } });
+
+      const { menu } = menuBuilder.build();
+
+      const fileMenu = menu.find(item => item.label === 'File');
+
+      return fileMenu.submenu.find(item => item.label === 'Open Recent');
+    }
+
+
+    it('should show empty state if no recent files', function() {
+
+      // when
+      const openRecent = getOpenRecent([]);
+
+      // then
+      const labels = openRecent.submenu.map(item => item.label);
+
+      expect(labels).to.eql([ 'Reopen Last File', undefined, 'No recent files' ]);
+
+      expect(openRecent.submenu[2].enabled).to.be.false;
+    });
+
+
+    it('should list recent files', function() {
+
+      // when
+      const openRecent = getOpenRecent([
+        { file: { path: '/a.bpmn' } },
+        { file: { path: '/b.bpmn' } }
+      ]);
+
+      // then
+      const labels = openRecent.submenu.map(item => item.label);
+
+      expect(labels).to.eql([ 'Reopen Last File', undefined, '/b.bpmn', '/a.bpmn' ]);
+    });
+
+  });
+
+
   describe('help menu', function() {
 
     it('should prevent duplicates', function() {
